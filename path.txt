@@ -1,0 +1,5 @@
+# 來源路徑 (第一行)
+C:\Users\LAB1422\Desktop\move script\test_src
+
+# 目的地路徑 (第二行)
+C:\Users\LAB1422\Desktop\move script\test_dest
